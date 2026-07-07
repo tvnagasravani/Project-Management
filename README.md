@@ -130,19 +130,4 @@ This tests the full Flask-Express-MongoDB loop across stable, observation, and e
 
 ---
 
-## 📝 Document Generation
-The academic project report has been compiled programmatically. If you need to rebuild the document, run the following at the root:
-```bash
-python generate_report.py
-```
-This will compile the formatted 35+ page report named `AI_Patient_Triage_EPM_Report.docx` with custom margins, tables, and sections.
 
----
-
-## 🧑‍💻 Student Information (RVCE ME Department)
-- **Gaurav Bhandary M** (1RV25MPD07)
-- **Chandan R** (1RV25MPD03)
-- **Anand R Pissay** (1RV25MPD02)
-- **Adarsh R Gowda** (1RV25MPD02)
-
-*Under the guidance of **Dr. Mahantesh M Math**.*
