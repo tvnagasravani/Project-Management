@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f8fafc] text-[#0f172a] font-sans antialiased overflow-x-hidden;
+  }
+}
+
+/* Custom premium light scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Premium Light Floating Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03), 0 10px 15px -3px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  border-color: rgba(203, 213, 225, 0.9);
+}
+
+/* Diagnostic soft glowing borders for light mode */
+.glass-card-glow-critical {
+  box-shadow: 0 4px 20px rgba(220, 38, 38, 0.08);
+  border-color: rgba(220, 38, 38, 0.3);
+}
+
+.glass-card-glow-high {
+  box-shadow: 0 4px 20px rgba(234, 88, 12, 0.08);
+  border-color: rgba(234, 88, 12, 0.3);
+}
+
+.glass-card-glow-moderate {
+  box-shadow: 0 4px 20px rgba(217, 119, 6, 0.06);
+  border-color: rgba(217, 119, 6, 0.2);
+}
+
+.glass-card-glow-low {
+  box-shadow: 0 4px 20px rgba(5, 150, 105, 0.06);
+  border-color: rgba(5, 150, 105, 0.2);
+}
+
+.glass-card-glow-discharge {
+  box-shadow: 0 4px 20px rgba(13, 148, 136, 0.06);
+  border-color: rgba(13, 148, 136, 0.2);
+}
+
+.pulse-glow-critical {
+  animation: criticalGlow 2.5s infinite;
+}
+
+@keyframes criticalGlow {
+  0%, 100% {
+    box-shadow: 0 4px 10px rgba(220, 38, 38, 0.06);
+    border-color: rgba(220, 38, 38, 0.25);
+  }
+  50% {
+    box-shadow: 0 4px 25px rgba(220, 38, 38, 0.15);
+    border-color: rgba(220, 38, 38, 0.6);
+  }
+}
