@@ -1,8 +1,6 @@
 # AI-Powered Patient Triage and Clinical Decision Support System
 
-An integrated, secure, and explainable emergency department patient triage platform developed under the **Essentials of Project Management (MIM325DK)** curriculum at **R V College of Engineering (RVCE)**.
-
-This system transitions standard clinical checklists into automated, data-driven diagnostic aids. By combining multi-class physiological classification with local Shapley Additive exPlanations (SHAP), the system outputs transparent patient risk ratings alongside checkable care directives.
+An integrated, secure, and explainable emergency department patient triage platform which transitions standard clinical checklists into automated, data-driven diagnostic aids. By combining multi-class physiological classification with local Shapley Additive exPlanations (SHAP), the system outputs transparent patient risk ratings alongside checkable care directives.
 
 ---
 
